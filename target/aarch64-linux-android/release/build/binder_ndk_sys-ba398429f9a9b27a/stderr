@@ -1,0 +1,869 @@
+   Compiling binder_ndk v1.0.0 (/workspaces/fas-rs/target/aarch64-linux-android/release/build/binder_ndk_sys-ba398429f9a9b27a/out/libbinder_ndk)
+warning: `extern` declarations without an explicit ABI are deprecated
+ --> src/lib.rs:2:5
+  |
+2 | pub extern fn AIBinder_getCallingU...
+  |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+  |
+  = note: `#[warn(missing_abi)]` on by default
+
+warning: `extern` declarations without an explicit ABI are deprecated
+ --> src/lib.rs:4:5
+  |
+4 | pub extern fn AIBinder_Weak_new() {}
+  |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+ --> src/lib.rs:6:5
+  |
+6 | pub extern fn AIBinder_Weak_delete...
+  |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+ --> src/lib.rs:8:5
+  |
+8 | pub extern fn AIBinder_Weak_promot...
+  |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:10:5
+   |
+10 | pub extern fn AIBinder_incStrong(...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:12:5
+   |
+12 | pub extern fn AIBinder_Weak_clone...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:14:5
+   |
+14 | pub extern fn AIBinder_lt() {}
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:16:5
+   |
+16 | pub extern fn AIBinder_Weak_lt() {}
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:18:5
+   |
+18 | pub extern fn AIBinder_Class_defi...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:20:5
+   |
+20 | pub extern fn AIBinder_Class_setO...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:22:5
+   |
+22 | pub extern fn AIBinder_Class_disa...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:24:5
+   |
+24 | pub extern fn AIBinder_Class_setH...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:26:5
+   |
+26 | pub extern fn AIBinder_Class_getD...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:28:5
+   |
+28 | pub extern fn AIBinder_new() {}
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:30:5
+   |
+30 | pub extern fn AIBinder_isRemote() {}
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:32:5
+   |
+32 | pub extern fn AIBinder_isAlive() {}
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:34:5
+   |
+34 | pub extern fn AIBinder_ping() {}
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:36:5
+   |
+36 | pub extern fn AIBinder_dump() {}
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:38:5
+   |
+38 | pub extern fn AIBinder_linkToDeat...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:40:5
+   |
+40 | pub extern fn AIBinder_unlinkToDe...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:42:5
+   |
+42 | pub extern fn AIBinder_getCalling...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:44:5
+   |
+44 | pub extern fn AIBinder_isHandling...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:46:5
+   |
+46 | pub extern fn AIBinder_decStrong(...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:48:5
+   |
+48 | pub extern fn AIBinder_debugGetRe...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:50:5
+   |
+50 | pub extern fn AIBinder_associateC...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:52:5
+   |
+52 | pub extern fn AIBinder_getClass() {}
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:54:5
+   |
+54 | pub extern fn AIBinder_getUserDat...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:56:5
+   |
+56 | pub extern fn AIBinder_prepareTra...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:58:5
+   |
+58 | pub extern fn AIBinder_transact() {}
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:60:5
+   |
+60 | pub extern fn AIBinder_DeathRecip...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:62:5
+   |
+62 | pub extern fn AIBinder_DeathRecip...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:64:5
+   |
+64 | pub extern fn AIBinder_DeathRecip...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:66:5
+   |
+66 | pub extern fn AIBinder_getExtensi...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:68:5
+   |
+68 | pub extern fn AIBinder_setExtensi...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:70:5
+   |
+70 | pub extern fn AIBinder_setRequest...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:72:5
+   |
+72 | pub extern fn AIBinder_getCalling...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:74:5
+   |
+74 | pub extern fn AIBinder_setMinSche...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:76:5
+   |
+76 | pub extern fn AIBinder_setInherit...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:78:5
+   |
+78 | pub extern fn AIBinder_fromJavaBi...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:80:5
+   |
+80 | pub extern fn AIBinder_toJavaBind...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:82:5
+   |
+82 | pub extern fn AParcel_delete() {}
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:84:5
+   |
+84 | pub extern fn AParcel_setDataPosi...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:86:5
+   |
+86 | pub extern fn AParcel_getDataPosi...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:88:5
+   |
+88 | pub extern fn AParcel_markSensiti...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:90:5
+   |
+90 | pub extern fn AParcel_writeStrong...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:92:5
+   |
+92 | pub extern fn AParcel_readStrongB...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:94:5
+   |
+94 | pub extern fn AParcel_writeParcel...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:96:5
+   |
+96 | pub extern fn AParcel_readParcelF...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+  --> src/lib.rs:98:5
+   |
+98 | pub extern fn AParcel_writeStatus...
+   |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:100:5
+    |
+100 | pub extern fn AParcel_readStatus...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:102:5
+    |
+102 | pub extern fn AParcel_writeStrin...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:104:5
+    |
+104 | pub extern fn AParcel_readString...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:106:5
+    |
+106 | pub extern fn AParcel_writeStrin...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:108:5
+    |
+108 | pub extern fn AParcel_readString...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:110:5
+    |
+110 | pub extern fn AParcel_writeParce...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:112:5
+    |
+112 | pub extern fn AParcel_readParcel...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:114:5
+    |
+114 | pub extern fn AParcel_writeInt32...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:116:5
+    |
+116 | pub extern fn AParcel_writeUint3...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:118:5
+    |
+118 | pub extern fn AParcel_writeInt64...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:120:5
+    |
+120 | pub extern fn AParcel_writeUint6...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:122:5
+    |
+122 | pub extern fn AParcel_writeFloat...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:124:5
+    |
+124 | pub extern fn AParcel_writeDoubl...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:126:5
+    |
+126 | pub extern fn AParcel_writeBool(...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:128:5
+    |
+128 | pub extern fn AParcel_writeChar(...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:130:5
+    |
+130 | pub extern fn AParcel_writeByte(...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:132:5
+    |
+132 | pub extern fn AParcel_readInt32(...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:134:5
+    |
+134 | pub extern fn AParcel_readUint32...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:136:5
+    |
+136 | pub extern fn AParcel_readInt64(...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:138:5
+    |
+138 | pub extern fn AParcel_readUint64...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:140:5
+    |
+140 | pub extern fn AParcel_readFloat(...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:142:5
+    |
+142 | pub extern fn AParcel_readDouble...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:144:5
+    |
+144 | pub extern fn AParcel_readBool() {}
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:146:5
+    |
+146 | pub extern fn AParcel_readChar() {}
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:148:5
+    |
+148 | pub extern fn AParcel_readByte() {}
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:150:5
+    |
+150 | pub extern fn AParcel_writeInt32...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:152:5
+    |
+152 | pub extern fn AParcel_writeUint3...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:154:5
+    |
+154 | pub extern fn AParcel_writeInt64...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:156:5
+    |
+156 | pub extern fn AParcel_writeUint6...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:158:5
+    |
+158 | pub extern fn AParcel_writeFloat...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:160:5
+    |
+160 | pub extern fn AParcel_writeDoubl...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:162:5
+    |
+162 | pub extern fn AParcel_writeBoolA...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:164:5
+    |
+164 | pub extern fn AParcel_writeCharA...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:166:5
+    |
+166 | pub extern fn AParcel_writeByteA...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:168:5
+    |
+168 | pub extern fn AParcel_readInt32A...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:170:5
+    |
+170 | pub extern fn AParcel_readUint32...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:172:5
+    |
+172 | pub extern fn AParcel_readInt64A...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:174:5
+    |
+174 | pub extern fn AParcel_readUint64...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:176:5
+    |
+176 | pub extern fn AParcel_readFloatA...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:178:5
+    |
+178 | pub extern fn AParcel_readDouble...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:180:5
+    |
+180 | pub extern fn AParcel_readBoolAr...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:182:5
+    |
+182 | pub extern fn AParcel_readCharAr...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:184:5
+    |
+184 | pub extern fn AParcel_readByteAr...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:186:5
+    |
+186 | pub extern fn AParcel_getAllowFd...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:188:5
+    |
+188 | pub extern fn AParcel_reset() {}
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:190:5
+    |
+190 | pub extern fn AParcel_getDataSiz...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:192:5
+    |
+192 | pub extern fn AParcel_appendFrom...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:194:5
+    |
+194 | pub extern fn AParcel_create() {}
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:196:5
+    |
+196 | pub extern fn AParcel_marshal() {}
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:198:5
+    |
+198 | pub extern fn AParcel_unmarshal(...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:200:5
+    |
+200 | pub extern fn AParcel_fromJavaPa...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:202:5
+    |
+202 | pub extern fn ABinderProcess_sta...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:204:5
+    |
+204 | pub extern fn ABinderProcess_set...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:206:5
+    |
+206 | pub extern fn ABinderProcess_isT...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:208:5
+    |
+208 | pub extern fn ABinderProcess_joi...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:210:5
+    |
+210 | pub extern fn ABinderProcess_set...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:212:5
+    |
+212 | pub extern fn ABinderProcess_han...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:214:5
+    |
+214 | pub extern fn AIBinder_markVendo...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:216:5
+    |
+216 | pub extern fn AIBinder_markSyste...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:218:5
+    |
+218 | pub extern fn AIBinder_markVintf...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:220:5
+    |
+220 | pub extern fn AIBinder_forceDown...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:222:5
+    |
+222 | pub extern fn AIBinder_forceDown...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:224:5
+    |
+224 | pub extern fn AStatus_newOk() {}
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:226:5
+    |
+226 | pub extern fn AStatus_fromExcept...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:228:5
+    |
+228 | pub extern fn AStatus_fromExcept...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:230:5
+    |
+230 | pub extern fn AStatus_fromServic...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:232:5
+    |
+232 | pub extern fn AStatus_fromServic...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:234:5
+    |
+234 | pub extern fn AStatus_fromStatus...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:236:5
+    |
+236 | pub extern fn AStatus_isOk() {}
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:238:5
+    |
+238 | pub extern fn AStatus_getExcepti...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:240:5
+    |
+240 | pub extern fn AStatus_getService...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:242:5
+    |
+242 | pub extern fn AStatus_getStatus(...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:244:5
+    |
+244 | pub extern fn AStatus_getMessage...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:246:5
+    |
+246 | pub extern fn AStatus_getDescrip...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:248:5
+    |
+248 | pub extern fn AStatus_deleteDesc...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:250:5
+    |
+250 | pub extern fn AStatus_delete() {}
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:252:5
+    |
+252 | pub extern fn AServiceManager_ad...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:254:5
+    |
+254 | pub extern fn AServiceManager_ch...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:256:5
+    |
+256 | pub extern fn AServiceManager_ge...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:258:5
+    |
+258 | pub extern fn AServiceManager_re...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:260:5
+    |
+260 | pub extern fn AServiceManager_wa...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:262:5
+    |
+262 | pub extern fn AServiceManager_re...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:264:5
+    |
+264 | pub extern fn AServiceManager_No...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:266:5
+    |
+266 | pub extern fn AServiceManager_is...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:268:5
+    |
+268 | pub extern fn AServiceManager_fo...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:270:5
+    |
+270 | pub extern fn AServiceManager_is...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:272:5
+    |
+272 | pub extern fn AServiceManager_ge...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:274:5
+    |
+274 | pub extern fn AServiceManager_fo...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:276:5
+    |
+276 | pub extern fn AServiceManager_se...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:278:5
+    |
+278 | pub extern fn AServiceManager_tr...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:280:5
+    |
+280 | pub extern fn AServiceManager_re...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:282:5
+    |
+282 | pub extern fn _Z25AIBinder_toPla...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:284:5
+    |
+284 | pub extern fn _Z27AIBinder_fromP...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:286:5
+    |
+286 | pub extern fn _Z26AParcel_viewPl...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `extern` declarations without an explicit ABI are deprecated
+   --> src/lib.rs:288:5
+    |
+288 | pub extern fn _Z26AParcel_viewPl...
+    |     ^^^^^^ help: explicitly specify the "C" ABI: `extern "C"`
+
+warning: `binder_ndk` (lib) generated 144 warnings (run `cargo fix --lib -p binder_ndk` to apply 144 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.97s

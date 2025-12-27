@@ -1,0 +1,1 @@
+/workspaces/fas-rs/target/aarch64-linux-android/release/build/binder_ndk_sys-ba398429f9a9b27a/out/aarch64-linux-android/debug/libbinder_ndk.so: /workspaces/fas-rs/target/aarch64-linux-android/release/build/binder_ndk_sys-ba398429f9a9b27a/out/libbinder_ndk/src/lib.rs

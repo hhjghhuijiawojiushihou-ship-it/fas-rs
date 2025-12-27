@@ -1,0 +1,2 @@
+crago::rustc-cfg=const_checked_div
+crago::rustc-cfg=nightly

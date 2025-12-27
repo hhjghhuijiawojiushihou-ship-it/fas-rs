@@ -1,0 +1,9 @@
+/workspaces/fas-rs/target/aarch64-linux-android/release/build/frame-analyzer-3ead558c5d3b4a79/out/ebpf_target/bpfel-unknown-none/release/deps/aya_ebpf_bindings-ea13e44ba42725f7.d: /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aya-ebpf-bindings-0.1.2/src/lib.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aya-ebpf-bindings-0.1.2/src/x86_64/bindings.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aya-ebpf-bindings-0.1.2/src/x86_64/helpers.rs
+
+/workspaces/fas-rs/target/aarch64-linux-android/release/build/frame-analyzer-3ead558c5d3b4a79/out/ebpf_target/bpfel-unknown-none/release/deps/libaya_ebpf_bindings-ea13e44ba42725f7.rlib: /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aya-ebpf-bindings-0.1.2/src/lib.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aya-ebpf-bindings-0.1.2/src/x86_64/bindings.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aya-ebpf-bindings-0.1.2/src/x86_64/helpers.rs
+
+/workspaces/fas-rs/target/aarch64-linux-android/release/build/frame-analyzer-3ead558c5d3b4a79/out/ebpf_target/bpfel-unknown-none/release/deps/libaya_ebpf_bindings-ea13e44ba42725f7.rmeta: /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aya-ebpf-bindings-0.1.2/src/lib.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aya-ebpf-bindings-0.1.2/src/x86_64/bindings.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aya-ebpf-bindings-0.1.2/src/x86_64/helpers.rs
+
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aya-ebpf-bindings-0.1.2/src/lib.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aya-ebpf-bindings-0.1.2/src/x86_64/bindings.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aya-ebpf-bindings-0.1.2/src/x86_64/helpers.rs:

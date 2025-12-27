@@ -1,0 +1,6 @@
+cargo:rerun-if-env-changed=LLVM_SYS_211_PREFIX
+cargo:rerun-if-env-changed=LLVM_SYS_211_IGNORE_BLOCKLIST
+cargo:rerun-if-env-changed=LLVM_SYS_211_STRICT_VERSIONING
+cargo:rerun-if-env-changed=LLVM_SYS_211_NO_CLEAN_CFLAGS
+cargo:rerun-if-env-changed=LLVM_SYS_211_USE_DEBUG_MSVCRT
+cargo:rerun-if-env-changed=LLVM_SYS_211_FFI_WORKAROUND
